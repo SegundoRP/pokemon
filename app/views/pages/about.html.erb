@@ -1,0 +1,13 @@
+<h1>Hello world</h1>
+
+<% @students.each do |student| %>
+  <%= student %>
+<% end %>
+
+<form action="/answer" data-turbo="false">
+  <label for="question">Your question</label>
+  <input type="text" id="question" name="petition">
+  <input type="submit" value="Ask!">
+</form>
+
+<%= console %>
